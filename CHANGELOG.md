@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.10] - 2026-12-07
+
+### Changed
+
+- Bumped xmltodict to v1.0.6
+
 ## [1.6.9] - 2026-12-07
 
 ### Changed
