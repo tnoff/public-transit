@@ -21,7 +21,7 @@ dependencies = [
     "pytz==2026.6",
     "SQLAlchemy==2.1.10",
     "requests==2.34.2",
-    "xmltodict==1.0.4",
+    "xmltodict==1.1.0",
 ]
 
 [project.optional-dependencies]
