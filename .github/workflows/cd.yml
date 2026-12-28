@@ -166,7 +166,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: tnoff/github-workflows/.github/workflows/techdocs-publish-oidc.yml@057fc60270d3857b4b14de0361b7e9b6ee2889a1  # techdocs-publish-oidc-v1.1.4
+    uses: tnoff/github-workflows/.github/workflows/techdocs-publish-oidc.yml@ac710a1d4dd7ff0bb4446ededb4990bb2618a040  # techdocs-publish-oidc-v1.1.5
     with:
       entity_ref: default/Component/public-transit
       techdocs_bucket_name: backstage_techdocs
